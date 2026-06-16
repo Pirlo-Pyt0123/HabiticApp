@@ -1,0 +1,31 @@
+name: cintapp
+description: "HápticNav - Cinturón Háptico de Orientación para personas con discapacidad visual"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_blue_plus: ^1.35.3
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  geolocator: ^13.0.2
+  shared_preferences: ^2.3.3
+  permission_handler: ^11.3.1
+  url_launcher: ^6.3.1
+  csv: ^6.0.0
+  provider: ^6.1.2
+  http: ^1.2.2
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
